@@ -1,5 +1,10 @@
 //! SigmaOS-autoconf — backend-dispatch library.
+//!
+//! Plus autoconf model: configure.ac directive extraction
+//! (AC_INIT/options/defines/checks/conditionals), .m4 macro registry,
+//! and config.h.in template parsing.
 #![forbid(unsafe_code)]
+pub mod autoconf;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
