@@ -1,6 +1,6 @@
 ---
 name: sigmaos-autoconf-maintenance
-description: Maintain SigmaOS-autoconf (system): Autoconf
+description: "Maintain SigmaOS-autoconf (system): Autoconf"
 ---
 
 # SigmaOS-autoconf Maintenance & Parity Skill
