@@ -1,6 +1,6 @@
 # SigmaOS-autoconf
 
-- **Description:** Autoconf
+- **Description:** Autoconf — SigmaOS component
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~852 non-empty LOC
 - **Tests:** `tests/` present
