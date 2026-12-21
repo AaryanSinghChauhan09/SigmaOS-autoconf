@@ -3,7 +3,7 @@ name = "SigmaOS-autoconf"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Autoconf"
+description = "Autoconf — SigmaOS component"
 upstream = []
 
 [contract]
