@@ -3,7 +3,7 @@ name = "SigmaOS-autoconf"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Autoconf — SigmaOS component"
+description = "autoconf multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]

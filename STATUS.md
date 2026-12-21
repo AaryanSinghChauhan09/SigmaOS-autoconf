@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Autoconf
+- **Description:** autoconf multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-autoconf` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
