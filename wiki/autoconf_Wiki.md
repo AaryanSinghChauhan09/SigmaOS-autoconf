@@ -4,7 +4,7 @@ Autoconf
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-autoconf`
 - **Maturity:** Implemented
 - **Language:** rust
 
